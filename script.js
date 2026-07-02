@@ -6,7 +6,7 @@ let offsetY = 0;
 let locked = false;
 let students = [];
 let lastAction = null;
-const DEV_MODE = true;
+const DEV_MODE = false;
 let ignoreNextDrag = false;
 let layoutPoints = {
     board: null,
