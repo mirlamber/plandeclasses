@@ -1042,7 +1042,12 @@ document.getElementById("importJsonInput").onchange = function(e) {
                         // Si l'élève n'existait pas encore dans la liste (import d'un plan seul), on crée une fausse étiquette pour la logique interne
                         if (!el.assignedStudent) {
                             let fakeStudent = document.createElement("div");
+                            fakeStudent.className = "student-label"; // 👈 On ajoute la classe CSS
                             fakeStudent.textContent = item.student;
+                            
+                            // 👈 On attache les événements (Drag & Drop + Clic Droit)
+                            setupStudentLabelEvents(fakeStudent); 
+                            
                             el.assignedStudent = fakeStudent;
                         }
 
